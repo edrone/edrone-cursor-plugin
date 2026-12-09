@@ -1,0 +1,26 @@
+{
+  "name": "edrone",
+  "displayName": "edrone",
+  "version": "1.0.0",
+  "description": "Ask questions about your online store's marketing and sales data in edrone and manage your account from the chat: campaigns, automations, revenue attribution, customers, products, traffic, onsite widgets, billing and answers from the edrone Help Center. Reading runs at once. Changes are made only when you ask.",
+  "author": {
+    "name": "edrone"
+  },
+  "homepage": "https://edrone.me/",
+  "repository": "https://github.com/edrone/edrone-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "edrone",
+    "ecommerce",
+    "marketing automation",
+    "crm",
+    "email marketing",
+    "newsletter",
+    "sms",
+    "revenue attribution",
+    "rfm",
+    "customer segments",
+    "analytics"
+  ],
+  "logo": "assets/logo.png"
+}
